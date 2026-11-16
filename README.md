@@ -25,6 +25,9 @@ I spent **6 years in the pharmaceutical industry**, then switched to data analyt
 ### 🎬 [Movies SQL Analysis](https://github.com/DarshanVaghela97/Movies-SQL-Analysis-Project)
 31 business questions on an IMDb-style movies database in MySQL, using joins, CTEs and window functions.
 
+### 🛒 [Olist E-Commerce Business Analysis SQL Project](https://github.com/DarshanVaghela97/Olist-Ecommerce-SQL-Analysis-Project)
+10 business questions on a Brazilian e-commerce database (100K orders) in MySQL: revenue, categories, sellers and monthly trends, using joins and CTEs.
+
 ---
 
 ## 🌱 Currently
