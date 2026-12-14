@@ -28,6 +28,9 @@ I spent **6 years in the pharmaceutical industry**, then switched to data analyt
 ### 🛒 [Olist E-Commerce Business Analysis SQL Project](https://github.com/DarshanVaghela97/Olist-Ecommerce-SQL-Analysis-Project)
 10 business questions on a Brazilian e-commerce database (100K orders) in MySQL: revenue, categories, sellers and monthly trends, using joins and CTEs.
 
+### 📚[Bookstore Analysis SQL Project](https://github.com/DarshanVaghela97/Bookstore-SQL-Analysis)
+20 questions on an online bookstore database in MySQL: genre sales, top customers, author performance and remaining stock, using joins, subqueries and aggregations.
+
 ---
 
 ## 🌱 Currently
